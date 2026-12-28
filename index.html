@@ -8,6 +8,35 @@
   gtag('js', new Date());
 </script>
 
+  <!-- Event snippet for Visualização de página (1) conversion page -->
+<script>
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18657119369/s-piCLfW8tYdEImZtMBF',
+      'value': 1.0,
+      'currency': 'BRL'
+  });
+</script>
+
+  <!-- Event snippet for Visualização de página (1) conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18657119369/s-piCLfW8tYdEImZtMBF',
+      'value': 1.0,
+      'currency': 'BRL',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="author" content="Lma Comercio LTDA — CNPJ 27.363.015/0001-70 (cautelarvistoriabr)">
